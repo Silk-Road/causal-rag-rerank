@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+
+# Knowledge-base data & embedding caches (not redistributed)
+data/
+cache/
+beir_data/
+beir_cache/
+
+# Run logs
+*.log
+
+# Build artifacts
+paper/*.aux
+paper/*.log
+paper/*.out

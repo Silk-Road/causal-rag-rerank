@@ -1,0 +1,17 @@
+# Core runtime (tested: torch 2.7.0, transformers 5.6.2, sentence-transformers 2.7.0)
+torch>=2.4
+transformers>=4.51
+sentence-transformers>=2.7
+
+# Numerics / ML utilities
+numpy
+scikit-learn
+jieba
+tqdm
+
+# Document loading & text processing
+langchain-community
+langchain-text-splitters
+pymupdf
+docx2txt
+langdetect
